@@ -1,21 +1,24 @@
-# Hi, I'm @aseawa
+# aseawa · ゲーム開発
 
-I'm working on Paper Studio, an open-source workspace for studying PDFs.
+Unity 6 と C# で、スキルを組み合わせて戦う 3D ゲーム『**SoulSea**』を作っています。
 
-### Paper Studio
+## SoulSea
 
-Use a digital pen or mouse to write on exam papers, worksheets and other PDFs. Track time by page, record multiple-choice answers and export an annotated PDF with study data.
+**飛んできた矢を、誰に、何本撃ち返すか。** 同じ二つのスキルでも、どちらを主役にするかで戦い方が変わります。
 
-[Open the app](https://aseawa.github.io/paper-studio/) · [View the project](https://github.com/aseawa/paper-studio) · [English guide](https://github.com/aseawa/paper-studio/blob/main/README.md)
+| 主スキル | 補助スキル | 戦闘で起きること |
+| :--- | :--- | :--- |
+| 反射 | 分裂 | 矢を1本受け止め、3方向に分裂させて最大3体の敵に撃ち返す。 |
+| 分裂 | 反射 | 最大3本の矢を受け止め、すべて射手に撃ち返す。 |
+
+Windows 版のプロトタイプでは、スキルを合成し、試し撃ちで軌道を確かめてから実戦に持ち込めます。
+
+今こだわっているのは、矢を受け止めた瞬間と、反撃が誰に当たったかが一目でわかる演出です。カメラやエフェクトの調整用に、合成から戦闘までの操作を自動化しました。同じ場面でスクリーンショットを撮り、戦闘ログと照らし合わせることができます。
 
 ---
 
-# 你好，我是 @aseawa
+### English
 
-我正在開發 Paper Studio，一個開源的 PDF 學習工作台。
+I’m building **SoulSea**, a 3D combat game in Unity 6 and C#. Reflect followed by Split turns one incoming arrow into a counterattack against up to three enemies. Reverse the order and you can send up to three arrows back at a single archer.
 
-### Paper Studio
-
-使用數碼筆或滑鼠在試卷、練習及其他 PDF 上書寫，記錄逐頁時間及選擇題答案，並匯出附有學習資料的批註 PDF。
-
-[開啟應用程式](https://aseawa.github.io/paper-studio/) · [查看專案](https://github.com/aseawa/paper-studio) · [繁體中文指南](https://github.com/aseawa/paper-studio/blob/main/README.zh-Hant.md)
+The Windows prototype lets you combine skills and try them out before battle. I use scripted previews, screenshots and combat logs to fine-tune the camera and effects so players can see where each hit lands.
